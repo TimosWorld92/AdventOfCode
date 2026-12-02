@@ -30,10 +30,7 @@ unset($count[$first]);
 $second = array_key_first($count);
 unset($count[$second]);
 $third = array_key_first($count);
-dump($first);
-dump($second);
-dump($third);
-dump($first * $second * $third);
+$highest = $first * $second * $third;
 
 asort($count);
 $first = array_key_first($count);
@@ -41,9 +38,7 @@ unset($count[$first]);
 $second = array_key_first($count);
 unset($count[$second]);
 $third = array_key_first($count);
-dump($first);
-dump($second);
-dump($third);
-dump($first * $second * $third);
+$lowest = $first * $second * $third;
 
-echo '<p>Hallo Welt! 👋</p>';
+echo '<p>Höchster Wert: ' . $highest . ' <p>';
+echo '<p>Niedrigster Wert: ' . $lowest . ' <p>';
