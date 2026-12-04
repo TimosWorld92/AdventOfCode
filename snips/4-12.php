@@ -153,6 +153,3 @@ function findBestSolution(array $realPossibilities): string {
 	return $bestOne;
 }
 
-#dump(findAnotherSolution('????g?yb', ['g','y','b']));
-#dump(findFittingString('o??v???y'));
-#dump(stringFitsBarcode($line, 'ovvvvvvy') ? 1: 0);
