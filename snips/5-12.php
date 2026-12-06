@@ -116,8 +116,6 @@ foreach ($permutations as $permutation) {
     $numbers[] = pushButtons($firstFunction, $secondFunction, $thirdFunction);
 }
 
-dump($numbers);
-
 $uniqueNumbers = [];
 foreach ($numbers as $number) {
     if (!in_array($number, $uniqueNumbers)) {
